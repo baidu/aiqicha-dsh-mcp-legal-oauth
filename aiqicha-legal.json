@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "aiqicha-legal",
+  "name": "爱企查·法律专家",
+  "vendor": "爱企查",
+  "icon": "./assets/aqc_legal.svg",
+  "category": "工具与能力",
+  "summary": "法律法规 / 法条 / 裁判文书 / 法律文书草稿 / 引用核验"
+}

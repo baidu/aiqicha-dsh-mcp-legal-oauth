@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "detail": "README.md",
+    "title": "Aiqicha Legal Expert",
+    "description": "Connect the Aiqicha legal expert MCP service through OAuth. Sign in once in the browser, then search statutes and cases, draft case analyses and legal documents, and verify citations."
+  }
+}
